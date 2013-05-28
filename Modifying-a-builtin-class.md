@@ -2,8 +2,7 @@ If you are modifying code in one of the builtin classes, such as str you will ne
 
 1. modify the source 
 2. run dist (make sure you have the GitPython lib installed)
-./m dist
+`./m dist`
 now you can run your test:
-./m run mystr.py
-
+`./m run mystr.py`
 
