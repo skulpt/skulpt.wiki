@@ -199,17 +199,18 @@ $ ./m run blah.py
 ```
 If the outputs don't match, then there's something to be fixed. Try to narrow it down to something minimal that just has one specific bug, and then add it to the test suite as test/run/tXXX.py.
 
-There's a helper script that just looks for the next available XXX and opens vim to let you paste the test case: 
+There's a helper script that just looks for the next available XXX and opens vim to let you paste the test case:
 ```sh
 # nrt standing for New Run Test
 $ ./m nrt 
 ```
-nrt will automatically add the expected output and other files so that your new test will be a part of ```sh
+nrt will automatically add the expected output and other files so that your new test will be a part of
+```sh
 $ ./m test
 ```
 for all time.
 
-If you have done something really invasive you will want to regenerate all the tests, you can run 
+If you have done something really invasive you will want to regenerate all the tests, you can run
 ```sh
 $ ./m regenruntests
 ```
