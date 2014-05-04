@@ -219,4 +219,8 @@ to do this. That runs python on all the .py files and saves the output to the sa
 >>> print t
 <turtle.Turtle object at 0x1009a6590>
 ```
-It would be impossible to arrange for you to have a turtle at exactly that address, and in any case skulpt doesn't worry about that information and would simply print out `<turtle.Turtle Object>` This is a perfect example of when to use a force file. Simply edit the real file and remove the hex address. There are other cases where you may run into this as well.
+It would be impossible to arrange for you to have a turtle at exactly that address, and in any case skulpt doesn't worry about that information and would simply print out
+```python
+<turtle.Turtle Object>
+```
+This is a perfect example of when to use a force file. Simply edit the real file and remove the hex address. There are other cases where you may run into this as well.
