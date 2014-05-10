@@ -1,4 +1,4 @@
-# Testing of turtle lib
+# Testing the turtle lib
 
 If you want to add a test for the turtle library you should follow the following route:
 
