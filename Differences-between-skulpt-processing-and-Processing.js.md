@@ -24,8 +24,8 @@ get frame rate | `frameRate` | `environment.frameRate`
 get screen width | width | `environment.width` or `screen.width`
 get screen height | height | `environment.height` or `screen.height`
 get/set frame count | frameCount = FPS | `environment.frameCount = FPS`
-online? || `environment.online`
-focused? || `environment.focused`
+online? | n/a | `environment.online`
+focused? | n/a | `environment.focused`
 get mouse pressed | `mousePressed` | `mouse.pressed`
 get key pressed | `keyPressed` |`environment.keyPressed`
 get mouse x |  `mouseX` | `mouse.x`
