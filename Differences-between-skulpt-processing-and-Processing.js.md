@@ -1,21 +1,54 @@
 ####Skulpt Processing notes
-Note: My sensibilites are somewhat offended by using functions (e.g. `width()`) to access fields, so I'm not listing those options here.
 
-Changes:
-- `frameRate(x)`, set frame rate
-- `environment.frameRate`, get frame rate
-- `environment.width`, `screen.width`, not `width`
-- `environment.height`, `screen.height`, not `height`
-- `environment.frameCount`, not `frameCount`
-- `environment.online`
-- `environment.focused`
-- `mouse.pressed`, not `mousePressed`
-- `environment.keyPressed`, not `keyPressed`
-- `mouse.x`, not `mouseX`
-- `mouse.y`, not `mouseY`
-- `mouse.px`, not `pmouseX`
-- `mouse.py`, not `pmouseY`
+The goal is to provide compatibility with the Python mode of Processing, as documented here: http://py.processing.org/reference/
 
+However, Python mode has some differences between the Java version that are not well documented. For example, in Java Processing, frameRate can be both a value (to see frame rate) and a function (to set the frame rate).
 
-Notes:
-- *Must* use Python's `math` module
+There are a few Python implementations for writing Processing sketches, but no standards. Here is a list of some implementations:
+
+1. http://py.processing.org/reference/ - Uses Jython, and can use official Processing libraries
+1. https://code.google.com/p/pyprocessing/ - Use CPython and OpenGL
+1. http://calicoproject.org/Calico_Processing - written in C#, used by IronPython, IronRuby, C#, etc.
+
+Each implementation has adapted the incompatible parts of Java Processing differently. If there is a consensus, we will use that.
+
+Differences between Java Processing and Skulpt Processing:
+
+1. You must use the run() function to start the process. 
+1. noLoop() will jump out of the loop
+
+Use | Java Processing | Skulpt Processing
+----|-----------------|------------------
+set frame rate | `frameRate(FPS)` | `frameRate(FPS)`
+get frame rate | `frameRate` | `environment.frameRate`
+get screen width | width | `environment.width` or `screen.width`
+get screen height | height | `environment.height` or `screen.height`
+get/set frame count | frameCount = FPS | `environment.frameCount = FPS`
+online? || `environment.online`
+focused? || `environment.focused`
+get mouse pressed | `mousePressed` | `mouse.pressed`
+get key pressed | `keyPressed` |`environment.keyPressed`
+get mouse x |  `mouseX` | `mouse.x`
+get mouse y | `mouseY` | `mouse.y`
+get previous mouse x | `pmouseX`| `mouse.px`
+get previous mouse y | `pmouseY` | `mouse.py`
+
+You may define any of the following special functions:
+
+1. draw()
+1. setup()
+1. mouseMoved()
+1. mouseClicked()
+1. mouseDragged()
+1. mouseMoved()
+1. mouseOut()
+1. mouseOver()
+1. mousePressed()
+1. mouseReleased()
+1. keyPressed()
+1. keyReleased()
+1. keyTyped()
+
+Other differences:
+
+1. Skulpt Processing does not implement any of the standard math functions, like sqrt, min, max. Use standard Python functions, or import the math module.
