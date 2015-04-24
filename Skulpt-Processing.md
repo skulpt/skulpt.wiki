@@ -2,7 +2,7 @@
 
 The goal of Skulpt Processing is to provide close compatibility with the Python mode of Processing, as documented here: http://py.processing.org/reference/
 
-However, Processing's Python mode has some differences between the Processing Java version that are not well documented. For example, in Java Processing, `frameRate` can be both a value (to see frame rate) and a function (to set the frame rate).
+However, Processing's Python mode has some differences with the Processing Java version that are not well documented. For example, in Java Processing, `frameRate` can be both a value (to see frame rate) and a function (to set the frame rate).
 
 There are a few Python implementations for writing Processing sketches, but no standards for dealing with those items that can't be ported. Here is a list of some Python Processing implementations:
 
