@@ -19,6 +19,7 @@ Differences between Java Processing and Skulpt Processing:
 1. Skulpt Processing does not implement any of the standard math functions, like sqrt, min, max. Use standard Python functions, or import the math module.
 
 Here is a table that lists the functional differences between the two implementations:
+
 Use | Java Processing | Skulpt Processing
 ----|-----------------|------------------
 set frame rate | `frameRate(FPS)` | `frameRate(FPS)`
