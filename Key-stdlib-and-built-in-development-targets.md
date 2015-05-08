@@ -6,11 +6,9 @@ Skulpt has an amazing and growing developer community.  Sometimes it can be hard
 ### Process
 Development tasks will be built-ins or stdlib modules that are high priority for use in education, because of their teaching value or ubiquity in common teaching code examples.  It's intended that these modules and tasks will get groomed, turned into Issues, claimed by one or more developers, and implemented via pull request.
 
-### Initial Draft
-This page will evolve quickly.  As a first draft, we need to collaborate quickly.  For that purpose, here is a publicly editable Google Doc.  Please log in to a google account when you edit or comment so we know who said what:
+### Coordination Issue
+[#400](https://github.com/skulpt/skulpt/issues/400) is where we're coordinating this.  The previously used Google Doc is here, for posterity:
 [https://docs.google.com/document/d/1LKjEYJT5Q2_P5B3FBUbyaSXxSzax1yBc1yETYhCwhgc/edit?usp=sharing](https://docs.google.com/document/d/1LKjEYJT5Q2_P5B3FBUbyaSXxSzax1yBc1yETYhCwhgc/edit?usp=sharing)
-
-I (@eah13) will tend the above document and replicated it here when it achieves some sort of stability.  From there, a Primarily Responsible Person (PRP) will volunteer for each chunk of work and see it through to completion.  At least that's the plan :) 
 
 ### Help wanted 
 
