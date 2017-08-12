@@ -1,4 +1,4 @@
-####Skulpt Processing
+#### Skulpt Processing
 
 The goal of Skulpt Processing is to provide close compatibility with the Python mode of Processing, as documented here: http://py.processing.org/reference/
 
